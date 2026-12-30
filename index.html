@@ -31,7 +31,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #6fd6cd;outline-offset:3p
 .rw{grid-column:2/-1}
 @media (max-width:980px){.r{grid-template-columns:96px minmax(0,1fr);column-gap:20px}.rc{grid-column:2;margin-top:8px}.rr{grid-template-columns:132px minmax(0,1fr);column-gap:24px}}
 @media (max-width:560px){.r{grid-template-columns:minmax(0,1fr)}.rc{grid-column:1}.rw{grid-column:1}.rr{grid-template-columns:minmax(0,1fr)}.rr .ra{max-width:160px}.ra:empty{display:none}}
-@keyframes histpan{from{background-position:0% 50%}to{background-position:100% 50%}}.hist{animation:histpan 26s linear infinite alternate}@media (prefers-reduced-motion:reduce){.hist{animation:none;background-position:30% 50%}}</style>
+.hist{position:relative;overflow:hidden}.hist>div{position:absolute;inset:0;background:url(research-05-history.jpg) 0 0/auto 100% no-repeat}.hist>div+div{opacity:0}</style>
 </head>
 <body>
 <div style="background: #0e1414; color: #e7ecea; min-height: 100vh; font-family: 'IBM Plex Sans', 'Noto Sans TC', 'PingFang TC', sans-serif">
@@ -87,7 +87,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #6fd6cd;outline-offset:3p
 <div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 12.5px; letter-spacing: 0.08em; line-height: 1.7; color: #9fb0ac"><span><a href="https://www.airitilibrary.com/Article/Detail/P20221101001-202208-202211010019-202211010019-65-85" style="color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #4d5f5c; text-underline-offset: 4px">期刊論文　《設計學刊》2022</a></span></div>
 </div>
 </div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><div role="img" aria-label="依時間推移的觀看歷程：《漁樂圖》上的結構隨時間變化" style="width: 100%; max-width: 104px; box-sizing: border-box; padding: 3px; background: #ffffff"><div class="hist" style="aspect-ratio: 300 / 609; background: url(research-05-history.jpg) 0% 50% / auto 100% no-repeat"></div></div></div>
+<div class="ra" style="padding-top: 5px"><div role="img" aria-label="依時間推移的觀看歷程：《漁樂圖》上的結構隨時間變化" style="width: 100%; max-width: 104px; box-sizing: border-box; padding: 3px; background: #ffffff"><div class="hist" style="aspect-ratio: 300 / 609"><div></div><div></div></div></div></div>
 <div class="rb rw">
 <div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">05</span><span style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 18px; font-weight: 500; line-height: 1.5; letter-spacing: 0.05em">以觀看經驗生成新的畫面</span></div>
 <div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 15px; line-height: 1.8; letter-spacing: 0.04em; color: #b4c0bd; margin-top: 8px; max-width: 36em">觀看者在歷程中形成的組織，也可以反過來成為創作的材料。</div>
@@ -256,7 +256,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #6fd6cd;outline-offset:3p
 <div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.04em; line-height: 1.7; color: #9fb0ac"><span><a href="https://www.airitilibrary.com/Article/Detail/P20221101001-202208-202211010019-202211010019-65-85" style="color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #4d5f5c; text-underline-offset: 4px">Journal paper: Journal of Design Studies, 2022</a></span></div>
 </div>
 </div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><div role="img" aria-label="Viewing history over time: the structure on Yu Le Tu changing from moment to moment" style="width: 100%; max-width: 104px; box-sizing: border-box; padding: 3px; background: #ffffff"><div class="hist" style="aspect-ratio: 300 / 609; background: url(research-05-history.jpg) 0% 50% / auto 100% no-repeat"></div></div></div>
+<div class="ra" style="padding-top: 5px"><div role="img" aria-label="Viewing history over time: the structure on Yu Le Tu changing from moment to moment" style="width: 100%; max-width: 104px; box-sizing: border-box; padding: 3px; background: #ffffff"><div class="hist" style="aspect-ratio: 300 / 609"><div></div><div></div></div></div></div>
 <div class="rb rw">
 <div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">05</span><span style="font-size: 19px; font-weight: 500; line-height: 1.35">Generating new pictures from viewing experience</span></div>
 <div style="font-size: 15.5px; line-height: 1.6; color: #b4c0bd; margin-top: 8px; max-width: 62ch">The organization a viewer forms while looking can in turn become material for making.</div>
@@ -401,5 +401,5 @@ button:focus-visible,a:focus-visible{outline:2px solid #6fd6cd;outline-offset:3p
   });
 })();
 </script>
-</body>
+<script>(function(){var P=47.2,H=238,W=1251;document.querySelectorAll('.hist').forEach(function(el){var a=el.children[0],b=el.children[1],k=0;function pos(d,i){var s=el.clientHeight/H;d.style.backgroundPosition=(-i*P*s)+'px 0'}if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;setInterval(function(){var h=el.clientHeight;if(!h)return;var s=h/H,n=Math.max(1,Math.floor((W*s-el.clientWidth)/(P*s))+1);pos(a,k);k=(k+1)%n;pos(b,k);b.style.transition='opacity .7s ease';b.style.opacity='1';setTimeout(function(){pos(a,k);b.style.transition='none';b.style.opacity='0'},800)},1300)})})();</script></body>
 </html>
