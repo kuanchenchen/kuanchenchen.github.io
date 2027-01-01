@@ -11,7 +11,7 @@
 <meta property="og:description" content="Kuan-Chen Chen (陳冠臻), Ph.D. in Design. Research on how people look at pictures: eye tracking, computational design and visual communication design. 陳冠臻，設計學博士，結合眼動追蹤與運算方法研究人如何觀看一幅畫面。">
 <meta property="og:url" content="https://kuanchenchen.github.io/">
 <meta property="og:image" content="https://kuanchenchen.github.io/portrait.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Kuan-Chen Chen", "alternateName": ["陳冠臻", "Kuan-Chen CHEN"], "url": "https://kuanchenchen.github.io/", "image": "https://kuanchenchen.github.io/portrait.jpg", "honorificSuffix": "Ph.D.", "jobTitle": "Ph.D. in Design", "alumniOf": {"@type": "CollegeOrUniversity", "name": "National Yunlin University of Science and Technology", "alternateName": "國立雲林科技大學"}, "knowsAbout": ["Eye tracking", "Computational design", "Visual communication design", "Information visualization"], "address": {"@type": "PostalAddress", "addressRegion": "Yunlin", "addressCountry": "TW"}, "email": "mailto:kuanchencf@gmail.com",
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Kuan-Chen Chen", "alternateName": ["陳冠臻", "Kuan-Chen CHEN"], "url": "https://kuanchenchen.github.io/", "image": "https://kuanchenchen.github.io/portrait.jpg", "honorificSuffix": "Ph.D.", "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "Ph.D. in Design"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "National Yunlin University of Science and Technology", "alternateName": "國立雲林科技大學"}, "knowsAbout": ["Eye tracking", "Computational design", "Visual communication design", "Information visualization"], "address": {"@type": "PostalAddress", "addressRegion": "Yunlin", "addressCountry": "TW"}, "email": "mailto:kuanchencf@gmail.com",
     "sameAs": ["https://orcid.org/0000-0002-5585-2222", "https://scholar.google.com/citations?user=z-MCkSwAAAAJ", "https://github.com/kuanchenchen"]}</script>
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +31,352 @@ button:focus-visible,a:focus-visible{outline:2px solid #6fd6cd;outline-offset:3p
 .rw{grid-column:2/-1}
 @media (max-width:980px){.r{grid-template-columns:96px minmax(0,1fr);column-gap:20px}.rc{grid-column:2;margin-top:8px}.rr{grid-template-columns:132px minmax(0,1fr);column-gap:24px}}
 @media (max-width:560px){.r{grid-template-columns:minmax(0,1fr)}.rc{grid-column:1}.rw{grid-column:1}.rr{grid-template-columns:minmax(0,1fr)}.rr .ra{max-width:160px}.ra:empty{display:none}}
-.hist{position:relative;overflow:hidden}.hist>div{position:absolute;inset:0;background:url(research-05-history.jpg) 0 0/auto 100% no-repeat}.hist>div+div{opacity:0}</style>
+/* A single editorial research list, based on the original site's grid. */
+.hero{display:flex;flex-wrap:wrap}
+.research-list{margin:0}
+.research-entry{
+  display:grid;grid-template-columns:136px minmax(0,1fr) 264px;
+  grid-template-areas:"visual title ." "visual body .";grid-template-rows:min-content 1fr;
+  gap:9px 32px;align-content:start;align-items:start;
+  padding:32px 0 34px;border-top:1px solid #2a3534;
+}
+.research-title{grid-area:title;display:flex;align-items:baseline;gap:14px;margin:0;
+  font-family:'Noto Sans TC','PingFang TC',sans-serif;font-size:19px;font-weight:500;
+  line-height:1.5;letter-spacing:.04em;min-width:0;color:#e7ecea}
+#en .research-title{font-family:'IBM Plex Sans',sans-serif;letter-spacing:0}
+.research-num{flex:none;font:400 12px/1.6 'IBM Plex Mono',Menlo,monospace;color:#6fd6cd;letter-spacing:.08em;min-width:23px}
+.research-title>span:last-child{text-wrap:balance;min-width:0}
+.research-title a{color:inherit;text-decoration:none}
+.research-title a:hover{color:#6fd6cd}
+.research-text{grid-area:body;min-width:0;padding-left:37px;max-width:42em}
+.research-description{font-family:'Noto Sans TC','PingFang TC',sans-serif;font-size:16px;line-height:1.9;letter-spacing:.035em;color:#c5d0cd}
+#en .research-description{font-family:'IBM Plex Sans',sans-serif;line-height:1.7;letter-spacing:0;font-size:16px}
+.research-reference{margin-top:14px;font-size:12.5px;line-height:1.7;letter-spacing:.045em;color:#9fb0ac}
+.research-reference a{color:inherit;text-decoration:underline;text-decoration-color:#4d5f5c;text-underline-offset:4px}
+.research-reference a:hover{color:#6fd6cd}
+.research-visual{grid-area:visual;min-width:0;margin:0;padding-top:3px}
+.research-visual>a{display:block;width:112px;max-width:100%}
+.research-visual img{display:block;width:100%;height:auto;box-sizing:border-box;padding:3px;background:#fff}
+.research-visual>a:hover{outline:1px solid #6fd6cd;outline-offset:4px}
+@media(max-width:980px){
+  .research-entry{grid-template-columns:132px minmax(0,1fr);grid-template-areas:"visual title" "visual body";column-gap:24px}
+}
+@media(max-width:680px){
+  .hero{padding-top:56px!important;gap:36px!important}
+  .hero-copy{gap:28px!important}
+  nav{gap:6px 18px!important}
+}
+@media(max-width:560px){
+  #zh .hero-copy>p:first-child{font-size:clamp(24px,6.9vw,32px)!important;letter-spacing:.04em!important}
+  #en .hero-copy>p:first-child{font-size:clamp(31px,8.7vw,38px)!important}
+  .research-entry{grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "body" "visual";grid-template-rows:auto auto auto;gap:10px;padding:25px 0 29px}
+  .research-title{font-size:18px;gap:12px;line-height:1.55}
+  .research-text{padding-left:35px;max-width:100%}
+  .research-description{font-size:16px;line-height:1.85;letter-spacing:.02em}
+  .research-reference{margin-top:11px;font-size:12px}
+  .research-visual{margin:6px 0 0 35px}
+  .research-visual>a{width:104px}
+  .research-visual>[role="img"]{max-width:104px!important}
+}
+
+/* Third revision: hierarchy through typography and alignment, not separate cards. */
+.hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;max-width:100%;padding-top:2px}
+.hero-links a{font:400 14px/1.7 'IBM Plex Sans','Noto Sans TC','PingFang TC',sans-serif;color:#6fd6cd;text-decoration:underline;text-decoration-color:#4d7773;text-underline-offset:5px}
+.hero-links a:hover{color:#e7ecea}
+.research-intro{display:grid;grid-template-columns:136px minmax(0,1fr) 264px;gap:0 32px;padding:10px 0 35px;align-items:baseline}
+.research-intro-label,.research-group-label,.research-feature-label{font:400 12px/1.65 'IBM Plex Mono','Noto Sans TC','PingFang TC',sans-serif;letter-spacing:.07em;color:#9fb0ac}
+.research-intro p{grid-column:2/3;margin:0;max-width:42em;color:#c5d0cd;font-size:16px;line-height:1.9;letter-spacing:.035em}
+#en .research-intro p{line-height:1.7;letter-spacing:0}
+.research-intro strong{font-weight:500;color:#e7ecea}
+.research-group-label{margin:0 0 12px 168px;letter-spacing:.11em}
+.research-entry{grid-template-columns:136px minmax(0,1fr) 264px;gap:9px 32px;grid-template-areas:"visual title ." "visual body ."}
+.research-entry .research-visual>a{width:124px}
+.research-entry .research-text{max-width:42em}
+.research-entry--feature{grid-template-columns:136px minmax(0,1fr) 204px 232px;grid-template-areas:"eyebrow title visual ." ". body visual .";grid-template-rows:min-content 1fr;padding-top:34px;padding-bottom:34px}
+.research-feature-label{grid-area:eyebrow;margin:4px 0 0;color:#6fd6cd}
+.research-entry--feature .research-visual{grid-area:visual;max-width:216px;padding:0}
+.research-entry--feature .history-frame{width:100%;max-width:172px;box-sizing:border-box;background:#fff;padding:3px}
+.research-entry--feature figcaption{margin-top:12px;max-width:216px;font:400 13px/1.6 'IBM Plex Sans','Noto Sans TC','PingFang TC',sans-serif;color:#aebdb9}
+.history-toggle{border:0;background:transparent;color:#6fd6cd;padding:2px 0;margin:10px 0 0;font:400 13px/1.6 'IBM Plex Sans','Noto Sans TC','PingFang TC',sans-serif;text-decoration:underline;text-decoration-color:#4d7773;text-underline-offset:4px;cursor:pointer}
+@media(max-width:980px){
+.research-intro{grid-template-columns:132px minmax(0,1fr);gap:0 24px}
+.research-group-label{margin-left:156px}
+.research-entry{grid-template-columns:132px minmax(0,1fr);grid-template-areas:"visual title" "visual body";column-gap:24px}
+.research-entry--feature{grid-template-columns:132px minmax(0,1fr);grid-template-areas:"eyebrow title" ". body" ". visual";grid-template-rows:auto auto auto}
+.research-entry--feature .research-visual{margin:10px 0 0 37px}
+}
+@media(max-width:560px){
+.research-intro{grid-template-columns:minmax(0,1fr);gap:9px;padding:4px 0 26px}
+.research-intro p{grid-column:1;font-size:16px;line-height:1.85;letter-spacing:.02em}
+.research-group-label{margin-left:0;margin-bottom:9px}
+.research-entry{grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "body" "visual";grid-template-rows:auto auto auto;gap:10px}
+.research-entry .research-visual>a{width:120px}
+.research-entry--feature{grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "title" "body" "visual";grid-template-rows:auto auto auto auto}
+.research-feature-label{margin:0 0 3px}
+.research-entry--feature .research-visual{margin:10px 0 0 35px}
+.research-entry--feature .history-frame{max-width:172px!important}
+}
+
+.hist{position:relative;overflow:hidden}.hist>div{position:absolute;inset:0;background:none}.hist>div+div{opacity:0}
+/* V4 editorial redesign. Distinct sections, no narrow columns or card chrome. */
+.research-intro{display:block;padding:8px 0 65px;}
+.research-intro-label{font-size:13px;letter-spacing:.13em;display:flex;align-items:baseline;gap:14px;margin-bottom:26px;}
+.research-intro-label span{font-size:11px;color:#788c87;}
+.direction-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;}
+.direction{border-top:1px solid #48615d;padding:21px 4px 0 0;}
+.direction-index{font:400 12px/1.5 'IBM Plex Mono',Menlo,monospace;color:#6fd6cd;letter-spacing:.1em;}
+.direction h3{font-family:'Noto Serif TC','Songti TC',serif;font-size:clamp(18px,2vw,25px);font-weight:300;color:#e7ecea;letter-spacing:.035em;line-height:1.5;margin:15px 0 13px;}
+#en .direction h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:29px;line-height:1.18;}
+.direction p{margin:0;max-width:25em;color:#b9c8c4;font-size:15.5px;line-height:1.8;letter-spacing:.025em;}
+.research-group-label{font-family:'Noto Serif TC','Songti TC',serif;font-size:27px;font-weight:300;color:#e7ecea;letter-spacing:.09em;margin:0 0 17px;}
+#en .research-group-label{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:34px;letter-spacing:0;}
+.research-entry--lead{grid-template-columns:minmax(0,1fr) minmax(200px,34%);grid-template-areas:"kicker visual" "title visual" "body visual";grid-template-rows:min-content min-content 1fr;gap:16px clamp(32px,7vw,100px);padding:40px 0 52px;min-height:350px;align-content:center;}
+.lead-kicker{grid-area:kicker;font:400 12px/1.7 'IBM Plex Mono','Noto Sans TC',sans-serif;letter-spacing:.11em;color:#6fd6cd;}
+.research-entry--lead .research-title{font-family:'Noto Serif TC','Songti TC',serif;font-size:clamp(25px,3vw,38px);font-weight:300;line-height:1.45;letter-spacing:.03em;}
+#en .research-entry--lead .research-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:37px;line-height:1.15;font-weight:500;}
+.research-entry--lead .research-text{padding:0;max-width:43em;}
+.research-entry--lead .research-description{font-size:17px;line-height:1.95;max-width:40em;}
+.research-entry--lead .research-visual{margin:0;display:flex;justify-content:center;align-items:flex-start;align-self:center;padding:0;}
+.research-entry--lead .research-visual>a{width:200px;max-width:100%;}
+.research-visual img{padding:0;}
+.selected-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px;border-top:1px solid #2a3534;border-bottom:1px solid #2a3534;padding:37px 0 40px;}
+.research-entry--selected{display:flex;flex-direction:column;gap:17px;padding:0;border:0;align-items:stretch;}
+.research-entry--selected .research-visual{order:-1;display:flex;justify-content:center;align-items:center;height:300px;padding:0;margin:0;background:#151f1e;}
+.research-entry--selected .research-visual>a{width:auto;max-width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:14px;box-sizing:border-box;}
+.research-entry--selected .research-visual img{width:auto;height:100%;max-height:272px;max-width:100%;object-fit:contain;background:transparent;}
+.research-entry--selected .research-title{font-size:20px;font-weight:500;line-height:1.5;min-height:3em;display:block;}
+.research-entry--selected .research-title>span:last-child{text-wrap:initial;}
+.research-entry--selected .research-text{padding:0;max-width:none;display:flex;flex-direction:column;flex:1;}
+.research-entry--selected .research-description{font-size:15.5px;line-height:1.85;letter-spacing:.02em;}
+.research-entry--selected .research-reference{margin-top:auto;padding-top:17px;font-size:12.5px;}
+.research-entry--feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,34%);grid-template-areas:"eyebrow visual" "title visual" "body visual";grid-template-rows:min-content min-content 1fr;gap:16px clamp(32px,7vw,100px);padding:52px 0 12px;border:0;}
+.research-entry--feature .research-feature-label{font-size:13px;letter-spacing:.11em;margin:0;}
+.research-entry--feature .research-title{font-family:'Noto Serif TC','Songti TC',serif;font-weight:300;font-size:clamp(25px,3vw,38px);line-height:1.45;letter-spacing:.03em;}
+#en .research-entry--feature .research-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:37px;line-height:1.15;font-weight:500;}
+.research-entry--feature .research-text{padding:0;max-width:39em;}
+.research-entry--feature .research-description{font-size:17px;}
+.research-entry--feature .research-visual{max-width:none;margin:0;align-self:start;justify-self:center;display:flex;flex-direction:column;align-items:center;}
+.research-entry--feature .history-frame{max-width:200px;width:200px;padding:0;}
+.research-entry--feature figcaption{text-align:left;max-width:200px;}
+.history-toggle{align-self:center;}
+.hero-links{gap:16px 23px;padding-top:1px;border-top:0;}
+.hero-links a{font-size:13px;color:#aabfb8;text-decoration-color:#57736d;text-underline-offset:4px;}
+.hero-links a:hover{color:#6fd6cd;}
+@media(max-width:980px){
+ .direction-grid{gap:24px;}
+ .selected-grid{column-gap:22px;}
+ .research-entry--selected .research-visual{height:230px;}
+ .research-entry--selected .research-visual img{max-height:202px;}
+ .research-entry--selected .research-title{font-size:17px;min-height:3em;}
+ .research-entry--lead,.research-entry--feature{grid-template-columns:minmax(0,1fr) minmax(180px,33%);gap:14px 32px;}
+}
+@media(max-width:700px){
+ .research-intro{padding-bottom:45px;}
+ .direction-grid{grid-template-columns:minmax(0,1fr);gap:18px;}
+ .direction{padding:16px 0 0;display:grid;grid-template-columns:35px minmax(0,1fr);column-gap:10px;}
+ .direction-index{grid-column:1;grid-row:1;margin:5px 0;}
+ .direction h3{grid-column:2;grid-row:1;margin:0 0 7px;font-size:22px;}
+ .direction p{grid-column:2;max-width:none;}
+ .selected-grid{grid-template-columns:minmax(0,1fr);gap:32px;padding:0;border-bottom:0;}
+ .research-entry--selected{display:grid;grid-template-columns:minmax(0,1fr) minmax(94px,34%);grid-template-areas:"title visual" "body visual";grid-template-rows:min-content 1fr;gap:9px 18px;padding:26px 0;border-bottom:1px solid #2a3534;align-items:start;}
+ .research-entry--selected .research-visual{grid-area:visual;order:0;height:auto;background:transparent;}
+ .research-entry--selected .research-visual>a{padding:0;height:auto;width:100%;}
+ .research-entry--selected .research-visual img{height:auto;width:100%;max-height:none;}
+ .research-entry--selected .research-title{grid-area:title;min-height:0;font-size:17px;}
+ .research-entry--selected .research-text{grid-area:body;padding:0;}
+ .research-entry--selected .research-description{font-size:15px;line-height:1.75;}
+ .research-entry--selected .research-reference{padding-top:11px;}
+ .research-entry--lead,.research-entry--feature{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"kicker" "title" "body" "visual";grid-template-rows:auto auto auto auto;gap:12px;padding:26px 0 34px;}
+ .research-entry--feature{grid-template-areas:"eyebrow" "title" "body" "visual";padding-top:31px;}
+ .research-entry--lead .research-visual,.research-entry--feature .research-visual{justify-self:center;margin-top:12px;}
+ .research-entry--lead .research-visual>a{width:165px;}
+ .research-entry--lead .research-description,.research-entry--feature .research-description{font-size:16px;line-height:1.85;}
+ .research-entry--lead .research-title,.research-entry--feature .research-title{font-size:28px;}
+ #en .research-entry--lead .research-title,#en .research-entry--feature .research-title{font-size:32px;}
+}
+@media(max-width:360px){.research-entry--selected{grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "body" "visual";}.research-entry--selected .research-visual{width:118px;justify-self:start}}
+
+/* Align the section title with the editorial grid; English is a quiet paired label. */
+.research-heading{display:flex;align-items:baseline;gap:20px;padding:76px 0 29px;}
+.research-heading-en{font:400 12px/1.5 'IBM Plex Mono',Menlo,monospace;color:#9fb0ac;letter-spacing:.1em;}
+.hero-links a[href^="mailto:"]{overflow-wrap:anywhere;max-width:100%;}
+@media(max-width:560px){.research-heading{padding:57px 0 25px;gap:14px}.research-heading .research-heading-title{font-size:36px!important}}
+
+.research-entry--lead{display:block;padding:38px 0 40px;min-height:0;}
+.research-entry--lead .lead-kicker{margin:0 0 13px;}
+.research-entry--lead .research-title{margin:0 0 17px;max-width:28em;}
+.research-entry--lead .research-text{max-width:52em;margin:0 0 40px;}
+.research-entry--lead .research-description{max-width:45em;}
+.thesis-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin:0;}
+.thesis-figure-group{min-width:0;border-top:1px solid #48615d;padding-top:17px;}
+.thesis-figure-group h4{font-family:'Noto Sans TC','PingFang TC',sans-serif;color:#e7ecea;font-size:16px;line-height:1.6;font-weight:500;letter-spacing:.065em;margin:0 0 18px;}
+#en .thesis-figure-group h4{font-family:'IBM Plex Sans',sans-serif;letter-spacing:0;}
+.thesis-triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start;}
+.thesis-figure{margin:0;min-width:0;}
+.thesis-figure a{display:block;max-width:100%;}
+.thesis-figure img{display:block;width:100%;height:auto;object-fit:contain;}
+.thesis-triptych img{width:100%;aspect-ratio:1/2.035;object-fit:contain;}
+.thesis-figure a:hover{outline:1px solid #6fd6cd;outline-offset:4px;}
+.thesis-figure figcaption,.thesis-source{margin:11px 0 0;font:400 12.5px/1.65 'IBM Plex Sans','Noto Sans TC','PingFang TC',sans-serif;color:#aebdb9;letter-spacing:.02em;}
+.thesis-source{color:#82958f;margin-top:17px;}
+.thesis-time{margin-top:28px;padding:18px 0 0;border-top:1px solid #2a3534;}
+.thesis-time summary{cursor:pointer;display:flex;align-items:baseline;justify-content:space-between;gap:18px;list-style:none;color:#e7ecea;font-size:15px;}
+.thesis-time summary::-webkit-details-marker{display:none;}
+.thesis-time .thesis-details-label{font-size:12px;color:#6fd6cd;}
+.thesis-time .thesis-details-label::before{content:"+ ";font-size:16px;}
+.thesis-time[open] .thesis-details-label::before{content:"− ";}
+.thesis-time-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:20px;}
+.thesis-time-grid img{width:100%;height:auto;}
+@media(max-width:700px){.research-entry--lead{padding-top:26px;}.research-entry--lead .research-text{margin-bottom:28px;}.thesis-gallery{grid-template-columns:minmax(0,1fr);gap:29px;}.thesis-triptych{gap:8px;}.thesis-figure-group h4{margin-bottom:14px;}.thesis-figure figcaption{font-size:11px;}.thesis-time summary{gap:8px;}.thesis-time-grid{grid-template-columns:minmax(0,1fr);}}
+
+.thesis-primary-visual{margin:0 0 35px;max-width:1100px;}
+.thesis-primary-visual img{display:block;width:100%;height:auto;max-width:100%;}
+.thesis-primary-visual a{display:block;}
+.thesis-primary-visual a:hover{outline:1px solid #6fd6cd;outline-offset:4px;}
+.thesis-primary-visual figcaption{font:400 13px/1.7 'IBM Plex Sans','Noto Sans TC','PingFang TC',sans-serif;color:#aebdb9;letter-spacing:.03em;margin:14px 0 0;}
+.thesis-more{margin:0;padding-top:17px;border-top:1px solid #2a3534;}
+.thesis-more summary{cursor:pointer;display:flex;align-items:baseline;justify-content:space-between;gap:18px;list-style:none;color:#e7ecea;font-size:15px;}
+.thesis-more summary::-webkit-details-marker{display:none;}
+.thesis-more .thesis-details-label{font-size:12px;color:#6fd6cd;flex:none;}
+.thesis-more .thesis-details-label::before{content:"+ ";font-size:16px;}
+.thesis-more[open] .thesis-details-label::before{content:"− ";}
+.thesis-more .thesis-gallery{margin-top:24px;}
+.thesis-time{margin-top:17px;}
+@media(max-width:560px){.thesis-primary-visual{margin-bottom:26px;}.thesis-more summary{flex-wrap:wrap;gap:5px;}.thesis-time summary{flex-wrap:wrap;gap:5px;}}
+
+/* Editorial spread: explanation and visual evidence share the same baseline. */
+.research-entry--lead{
+ display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.45fr);
+ grid-template-areas:"kicker visual" "title visual" "body visual" "more more" "time time";
+ grid-template-rows:min-content min-content 1fr auto auto;gap:12px clamp(27px,4vw,60px);align-items:start;padding:38px 0 38px;
+}
+.research-entry--lead .lead-kicker{grid-area:kicker;margin:3px 0 0;}
+.research-entry--lead .research-title{grid-area:title;font-size:clamp(25px,2.55vw,35px);line-height:1.45;margin:0 0 3px;letter-spacing:.03em;max-width:none;}
+#en .research-entry--lead .research-title{font-size:clamp(30px,2.85vw,40px);}
+.research-entry--lead .research-text{grid-area:body;margin:0 0 22px;padding:0;}
+.research-entry--lead .research-description{font-size:16px;line-height:1.92;max-width:29em;}
+.thesis-primary-visual{grid-area:visual;margin:0 0 21px;max-width:none;min-width:0;}
+.sequence-kicker{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0 0 14px;color:#9fb0ac;font:400 12px/1.5 'IBM Plex Mono','Noto Sans TC',sans-serif;letter-spacing:.08em;}
+.sequence-kicker a{font-family:'IBM Plex Sans','Noto Sans TC',sans-serif;color:#aebdb9;text-decoration:none;font-size:12px;}
+.sequence-kicker a:hover{color:#6fd6cd;outline:0;}
+.sequence-panels{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;}
+.sequence-frame{display:block;aspect-ratio:301 / 614;background-size:424.585% 105.212%;background-repeat:no-repeat;background-position-y:46.875%;}
+.sequence-frame-1{background-position-x:.921%}
+.sequence-frame-2{background-position-x:33.367%}
+.sequence-frame-3{background-position-x:65.711%}
+.sequence-frame-4{background-position-x:98.055%}
+.sequence-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;position:relative;margin-top:12px;color:#88a39d;font:400 11px/1.4 'IBM Plex Mono',Menlo,monospace;letter-spacing:.09em;}
+.sequence-track span{border-top:1px solid #48615d;padding-top:7px;}
+.sequence-track span:last-child::after{content:" →";float:right;color:#6fd6cd;}
+.thesis-primary-visual figcaption{margin-top:14px;max-width:100%;font-size:13px;}
+.thesis-more{grid-area:more;margin-top:7px;}
+.thesis-time{grid-area:time;margin-top:0;}
+@media(max-width:900px){
+ .research-entry--lead{grid-template-columns:minmax(0,1fr);grid-template-areas:"kicker" "title" "body" "visual" "more" "time";grid-template-rows:auto auto auto auto auto auto;gap:12px;}
+ .research-entry--lead .research-title{max-width:30em;font-size:31px;}
+ .research-entry--lead .research-description{max-width:50em;}
+ .research-entry--lead .research-text{margin-bottom:9px;}
+ .thesis-primary-visual{margin-bottom:19px;}
+}
+@media(max-width:480px){
+ .research-entry--lead .research-title{font-size:27px;}
+ .sequence-kicker{margin-bottom:10px;gap:10px;}
+ .sequence-panels{gap:4px;}
+ .sequence-track{gap:4px;}
+ .sequence-track span{font-size:10px;}
+}
+
+.research-entry--lead .research-title a .lead-main-title{display:block;font-size:1.1em;line-height:1.25;margin-bottom:12px;}
+.research-entry--lead .research-title a .lead-sub-title{display:block;font-size:.72em;line-height:1.5;color:#b3c2be;letter-spacing:.025em;}
+#en .research-entry--lead .research-title a .lead-sub-title{font-family:'IBM Plex Sans',sans-serif;font-size:.52em;line-height:1.4;letter-spacing:0;font-weight:400;}
+
+.sequence-panels--stages{align-items:start;gap:9px;}
+.stage-frame{min-width:0;margin:0;display:flex;flex-direction:column;}
+.stage-frame>a{display:block;width:100%;}
+.stage-frame img{width:100%;aspect-ratio:1/2.027;object-fit:contain;display:block;}
+.thesis-primary-visual .stage-frame figcaption{border-top:1px solid #48615d;margin:9px 0 0;padding-top:8px;line-height:1.5;display:flex;flex-direction:column;gap:5px;text-align:left;}
+.stage-number{color:#82a49d;font-size:11px;font-family:'IBM Plex Mono','Noto Sans TC',sans-serif;letter-spacing:.04em;}
+.stage-title{color:#d1dcd8;font-size:13px;font-weight:400;line-height:1.5;}
+.stage-reading-key{display:flex;flex-wrap:wrap;gap:8px 19px;align-items:baseline;}
+.stage-key{display:inline-flex;gap:6px;align-items:center;color:#c5d0cd;font-size:12px;}
+.stage-key i{display:inline-block;width:10px;height:10px;border:1px solid rgba(255,255,255,.35);}
+.stage-red{background:#cf6654}.stage-white{background:#ded7c9}
+.stage-source{flex-basis:100%;color:#82958f;font-size:11px;line-height:1.6;}
+@media(max-width:480px){.sequence-panels--stages{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px;}.stage-title{font-size:13px;}.stage-reading-key{gap:7px 13px;}}
+
+.direction-link{display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:inherit;cursor:pointer;transition:border-color .18s ease;}
+.direction-link:hover{border-top-color:#6fd6cd;}
+.direction-link:hover h3{color:#6fd6cd;}
+.direction-link:hover .direction-link-label{color:#e7ecea;}
+.direction-link-label{display:inline-flex;gap:8px;align-items:center;color:#6fd6cd;font-size:12px;letter-spacing:.035em;margin-top:20px;text-decoration:underline;text-decoration-color:#48615d;text-underline-offset:5px;}
+.direction-link-label span{text-decoration:none;font-size:14px;}
+.direction-link:focus-visible{outline:2px solid #6fd6cd;outline-offset:7px;}
+#research-experiential,#research-structure,#research-generative,#en-research-experiential,#en-research-structure,#en-research-generative{scroll-margin-top:35px;}
+.research-entry--feature{grid-template-columns:minmax(0,.8fr) minmax(0,1.45fr);grid-template-areas:"eyebrow visual" "title visual" "body visual";grid-template-rows:min-content min-content 1fr;gap:12px clamp(27px,4vw,60px);padding:47px 0 17px;}
+.research-entry--feature .research-title{font-size:clamp(24px,2.4vw,33px);line-height:1.5;}
+#en .research-entry--feature .research-title{font-size:clamp(28px,2.8vw,38px);}
+.research-entry--feature .research-description{font-size:16px;line-height:1.9;}
+.research-entry--feature .extension-visual{display:block;width:100%;max-width:none;justify-self:stretch;align-self:center;margin:0;padding:0;grid-area:visual;}
+.extension-kicker{color:#9fb0ac;font:400 12px/1.5 'IBM Plex Mono','Noto Sans TC',sans-serif;letter-spacing:.07em;margin:0 0 14px;}
+.research-entry--feature .extension-visual>a{display:block;width:100%;max-width:100%;}
+.research-entry--feature .extension-visual img{width:100%;height:auto;object-fit:contain;background:transparent;padding:0;}
+.research-entry--feature .extension-visual figcaption{max-width:none;margin-top:15px;line-height:1.8;}
+@media(max-width:900px){
+ .research-entry--feature{grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "title" "body" "visual";grid-template-rows:auto auto auto auto;gap:12px;padding-top:36px;}
+ .research-entry--feature .extension-visual{margin-top:15px;}
+}
+@media(max-width:700px){.direction-link{display:grid;grid-template-columns:35px minmax(0,1fr);column-gap:10px;}.direction-link .direction-link-label{grid-column:2;margin-top:13px;}}
+
+/* A concise academic introduction: one representative visual and no duplicated paper abstracts. */
+.research-intro{padding-bottom:39px;}
+.research-entry--lead{grid-template-areas:"kicker visual" "title visual" "body visual";grid-template-rows:min-content min-content 1fr;padding:35px 0 17px;}
+.research-entry--lead .research-text{max-width:30em;}
+.research-entry--lead .research-description{font-size:16px;}
+.research-entry--feature{border-top:1px solid #2a3534;grid-template-columns:minmax(0,.8fr) minmax(0,1.45fr);grid-template-areas:"eyebrow body" "title body";grid-template-rows:min-content 1fr;gap:7px clamp(27px,4vw,60px);padding:27px 0 0;}
+.research-entry--feature .research-title{font-size:25px;line-height:1.5;letter-spacing:.025em;}
+#en .research-entry--feature .research-title{font-size:29px;}
+.research-entry--feature .research-text{align-self:center;padding:0;}
+.research-entry--feature .research-description{font-size:16px;line-height:1.85;}
+@media(max-width:900px){.research-entry--lead{grid-template-areas:"kicker" "title" "body" "visual";grid-template-rows:auto auto auto auto;}.research-entry--feature{grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "title" "body";grid-template-rows:auto auto auto;gap:7px;padding-top:23px;}.research-entry--lead .research-text{max-width:50em;}}
+
+/* Non-interactive research agenda, not a segmented control or a multi-step workflow. */
+.research-intro--plain{padding:3px 0 29px;}
+.research-intro--plain .research-intro-label{margin-bottom:12px;}
+.research-intro--plain .direction-statement{font-family:'Noto Serif TC','Songti TC',serif;font-weight:300;font-size:clamp(19px,2.1vw,27px);line-height:1.65;color:#e7ecea;letter-spacing:.04em;margin:0;max-width:none;}
+#en .research-intro--plain .direction-statement{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(23px,2.3vw,31px);line-height:1.35;letter-spacing:0;}
+.research-intro--plain .direction-sep{color:#91a6a0;}
+.research-entry--lead{padding-top:29px;padding-bottom:9px;}
+@media(max-width:560px){.research-intro--plain{padding-bottom:25px;}.research-intro--plain .direction-statement{font-size:21px;line-height:1.7;}.research-intro--plain .research-intro-label{display:block;}.research-intro--plain .research-intro-label span{margin-left:10px;}}
+
+/* A three-part research agenda; static editorial typography, no interactive affordances. */
+.research-intro--agenda{display:block;padding:3px 0 27px;}
+.research-intro--agenda .research-intro-label{margin:0 0 20px;}
+.agenda-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,58px);}
+.agenda-item{min-width:0;}
+.agenda-item h3{margin:0 0 9px;font-family:'Noto Serif TC','Songti TC',serif;font-size:clamp(19px,1.75vw,24px);font-weight:300;letter-spacing:.025em;line-height:1.5;color:#e7ecea;}
+#en .agenda-item h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:26px;line-height:1.15;}
+.agenda-item p{font-size:15px;line-height:1.8;letter-spacing:.025em;color:#b9c8c4;margin:0;max-width:28em;}
+#en .agenda-item p{letter-spacing:0;}
+.research-entry--lead .research-title .lead-main-title{display:block;font-size:1.1em;line-height:1.25;margin-bottom:12px;}
+.research-entry--lead .research-title .lead-sub-title{display:block;font-size:.72em;line-height:1.5;color:#b3c2be;letter-spacing:.025em;}
+#en .research-entry--lead .research-title .lead-sub-title{font-family:'IBM Plex Sans',sans-serif;font-size:.52em;line-height:1.4;letter-spacing:0;font-weight:400;}
+/* Consistent single-column research output list; only text source links are clickable. */
+.published-research{margin-top:28px;}
+.published-research>h3{font-family:'Noto Serif TC','Songti TC',serif;font-weight:300;font-size:25px;letter-spacing:.06em;line-height:1.5;margin:0 0 17px;color:#e7ecea;}
+#en .published-research>h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;letter-spacing:0;}
+.published-row{display:grid;grid-template-columns:94px minmax(0,1fr);column-gap:30px;align-items:center;border-top:1px solid #2a3534;padding:21px 0;}
+.published-image{margin:0;max-width:94px;align-self:center;}
+.published-image img{width:100%;height:172px;object-fit:contain;display:block;}
+.published-content{min-width:0;max-width:58em;}
+.published-meta{color:#6fd6cd;font:400 11.5px/1.65 'IBM Plex Mono','Noto Sans TC',sans-serif;letter-spacing:.06em;}
+.published-content h4{margin:9px 0 7px;font-size:20px;font-weight:500;line-height:1.5;letter-spacing:.035em;color:#e7ecea;}
+#en .published-content h4{letter-spacing:0;font-size:20px;font-family:'IBM Plex Sans',sans-serif;}
+.published-content p{margin:0;color:#c5d0cd;font-size:15.5px;line-height:1.8;letter-spacing:.025em;}
+#en .published-content p{letter-spacing:0;}
+.paper-link{display:inline-block;margin-top:13px;font-size:13px;line-height:1.6;color:#9fb0ac;text-decoration:underline;text-decoration-color:#48615d;text-underline-offset:4px;}
+.paper-link:hover{color:#6fd6cd;}
+@media(max-width:700px){.agenda-columns{grid-template-columns:minmax(0,1fr);gap:16px;}.agenda-item h3{font-size:21px;margin-bottom:4px;}.agenda-item p{max-width:none;}.published-row{grid-template-columns:70px minmax(0,1fr);gap:17px;padding:21px 0;align-items:start;}.published-image{max-width:70px;align-self:start;padding-top:3px;}.published-image img{height:140px;}.published-content h4,#en .published-content h4{font-size:17px;line-height:1.5;}.published-content p{font-size:14.5px;line-height:1.75;}.paper-link{font-size:12px;margin-top:10px;}}
+</style>
 </head>
 <body>
 <div style="background: #0e1414; color: #e7ecea; min-height: 100vh; font-family: 'IBM Plex Sans', 'Noto Sans TC', 'PingFang TC', sans-serif">
@@ -43,57 +388,33 @@ button:focus-visible,a:focus-visible{outline:2px solid #6fd6cd;outline-offset:3p
 <nav style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 30px; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 14px; letter-spacing: 0.16em"><a href="#research">研究</a><a href="#publications">著作</a><a href="#teaching">教學</a><a href="#background">學經歷</a><a href="#contact">聯絡</a><button type="button" data-lang="en" aria-label="Switch to English" style="background: none; border: 0; padding: 8px 0; margin: 0; cursor: pointer; line-height: inherit; font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 14px; letter-spacing: 0.08em; color: #6fd6cd">EN</button></nav>
 </header>
 
-<section style="display: flex; flex-wrap: wrap; gap: 48px 90px; padding-top: 96px">
-<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 44px">
+<section class="hero" style="display: flex; flex-wrap: wrap; gap: 48px 90px; padding-top: 96px">
+<div class="hero-copy" style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 44px">
 <p style="margin: 0; font-family: 'Noto Serif TC', 'Songti TC', serif; font-size: clamp(34px, 4.2vw, 60px); font-weight: 300; line-height: 1.5; letter-spacing: 0.08em">凝視最久的地方，<br>未必是組織畫面的關鍵。</p>
 <div style="height: 1px; background: #2a3534"></div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px 48px"><p style="margin: 0; flex: 1 1 320px; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 16px; line-height: 1.9; letter-spacing: 0.04em">我研究人如何觀看一幅畫面。我結合眼動追蹤與運算方法，把視線在畫面中停留、移動與折返的歷程，轉為可以分析與視覺化的結構，並提出「經驗式構圖」來描述觀看當下形成的視覺組織。</p><p style="margin: 0; flex: 1 1 320px; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 16px; line-height: 1.9; letter-spacing: 0.04em">在此之前，我在柏林藝術大學研修，回國後於業界從事視覺傳達設計，並自 2015 年起在大學兼任教學。</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px 48px"><p style="margin: 0; flex: 1 1 320px; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 16px; line-height: 1.9; letter-spacing: 0.04em">我的研究關注人如何觀看一幅畫面，以及視覺結構如何在觀看歷程中生成。我結合眼動追蹤與運算方法，分析視線的停留、移動與折返，並以「經驗式構圖」表徵觀看者在過程中形成的視覺組織。</p><p style="margin: 0; flex: 1 1 320px; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 16px; line-height: 1.9; letter-spacing: 0.04em">在此之前，我在柏林藝術大學研修，回國後於業界從事視覺傳達設計，並自 2015 年起累積大學兼任教學經驗。</p></div>
 </div>
 <div style="flex: 1 1 300px; max-width: 358px; display: flex; flex-direction: column; gap: 22px">
 <img src="portrait.jpg" alt="陳冠臻個人照" style="width: 168px; height: 210px; object-fit: cover">
 <div style="height: 1px; background: #2a3534"></div>
-<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">現職</div><div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; letter-spacing: 0.04em; font-size: 15px; line-height: 1.6">設計學博士</div></div><div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">學位</div><div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; letter-spacing: 0.04em; font-size: 15px; line-height: 1.6">國立雲林科技大學設計學研究所</div></div><div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">所在地</div><div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; letter-spacing: 0.04em; font-size: 15px; line-height: 1.6">臺灣雲林</div></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">學術身分</div><div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; letter-spacing: 0.04em; font-size: 15px; line-height: 1.6">設計學博士</div></div><div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">學位</div><div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; letter-spacing: 0.04em; font-size: 15px; line-height: 1.6">國立雲林科技大學設計學研究所</div></div><div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">所在地</div><div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; letter-spacing: 0.04em; font-size: 15px; line-height: 1.6">臺灣雲林</div></div>
+<div class="hero-links"><a href="Kuan-Chen-Chen-CV.pdf" download>CV (PDF)</a><a href="mailto:kuanchencf@gmail.com">kuanchencf@gmail.com</a></div>
 </div>
 </section>
-<div id="research" class="r rr" style="align-items: baseline; padding: 76px 0 20px">
-<div class="ra" style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.1em; color: #9fb0ac">RESEARCH</div>
-<h2 class="rb" style="margin: 0; font-family: 'Noto Serif TC', 'Songti TC', serif; font-size: 40px; font-weight: 300; line-height: 1.3; letter-spacing: 0.1em">研究</h2>
-</div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><img src="research-01.jpg" alt="《漁樂圖》上由觀看歷程生成的區域結構" style="width: 100%; max-width: 104px; height: auto; display: block; box-sizing: border-box; padding: 3px; background: #ffffff"></div>
-<div class="rb rw">
-<div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">01</span><span style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 18px; font-weight: 500; line-height: 1.5; letter-spacing: 0.05em"><a href="https://hdl.handle.net/11296/w4rag5" style="color: inherit; text-decoration: none">經驗式構圖：從觀看到結構的運算框架</a></span></div>
-<div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 15px; line-height: 1.8; letter-spacing: 0.04em; color: #b4c0bd; margin-top: 8px; max-width: 36em">常見的眼動分析先用興趣區切割畫面，再統計各區被看了多少。我不預先切割，以整幅畫為範圍保留視線的移動與關聯，建立一套把觀看歷程建模並視覺化的方法，首先在山水畫《漁樂圖》的觀看中檢驗。</div>
-<div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 12.5px; letter-spacing: 0.08em; line-height: 1.7; color: #9fb0ac"><span><a href="https://hdl.handle.net/11296/w4rag5" style="color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #4d5f5c; text-underline-offset: 4px">博士論文　國立雲林科技大學, 2026</a></span></div>
+<div id="research" class="research-heading">
+<h2 class="research-heading-title" style="margin: 0; font-family: 'Noto Serif TC', 'Songti TC', serif; font-size: 40px; font-weight: 300; line-height: 1.3; letter-spacing: 0.1em">研究</h2>
+<span class="research-heading-en">RESEARCH</span>
 </div>
-</div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><img src="research-02.jpg" alt="《漁樂圖》上以線條粗細表示連結強度的關係結構圖" style="width: 100%; max-width: 104px; height: auto; display: block; box-sizing: border-box; padding: 3px; background: #ffffff"></div>
-<div class="rb rw">
-<div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">02</span><span style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 18px; font-weight: 500; line-height: 1.5; letter-spacing: 0.05em"><a href="https://ieeexplore.ieee.org/document/10303042/" style="color: inherit; text-decoration: none">構圖中的關係結構視覺化</a></span></div>
-<div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 15px; line-height: 1.8; letter-spacing: 0.04em; color: #b4c0bd; margin-top: 8px; max-width: 36em">把凝視點之間的連結畫成關係結構，讓畫面各部分在觀看中如何彼此牽動，可以直接被看見與比較。</div>
-<div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 12.5px; letter-spacing: 0.08em; line-height: 1.7; color: #9fb0ac"><span><a href="https://ieeexplore.ieee.org/document/10303042/" style="color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #4d5f5c; text-underline-offset: 4px">研討會論文　IV 2023, Tampere</a></span></div>
-</div>
-</div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><img src="research-03-gaze.jpg" alt="山水畫上的凝視分布與留白" style="width: 100%; max-width: 104px; height: auto; display: block; box-sizing: border-box; padding: 3px; background: #ffffff"></div>
-<div class="rb rw">
-<div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">03</span><span style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 18px; font-weight: 500; line-height: 1.5; letter-spacing: 0.05em"><a href="https://ieeexplore.ieee.org/document/10017711/" style="color: inherit; text-decoration: none">山水畫中留白與掃視路徑的視覺化</a></span></div>
-<div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 15px; line-height: 1.8; letter-spacing: 0.04em; color: #b4c0bd; margin-top: 8px; max-width: 36em">把觀看山水畫時的凝視點與掃視路徑轉成節點與連線來分析。結果顯示視線會在留白處形成許多路徑與反覆的掃視，這是熱區圖看不出來的：留白不只是概念，而是在觀看中起作用的力量。</div>
-<div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 12.5px; letter-spacing: 0.08em; line-height: 1.7; color: #9fb0ac"><span><a href="https://ieeexplore.ieee.org/document/10017711/" style="color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #4d5f5c; text-underline-offset: 4px">研討會論文　IV 2022, Vienna</a></span></div>
-</div>
-</div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><img src="research-04-heatmap.jpg" alt="山水畫上的凝視熱區圖" style="width: 100%; max-width: 104px; height: auto; display: block; box-sizing: border-box; padding: 3px; background: #ffffff"></div>
-<div class="rb rw">
-<div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">04</span><span style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 18px; font-weight: 500; line-height: 1.5; letter-spacing: 0.05em"><a href="https://www.airitilibrary.com/Article/Detail/P20221101001-202208-202211010019-202211010019-65-85" style="color: inherit; text-decoration: none">瀏覽軌跡與語意解構中國山水</a></span></div>
-<div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 15px; line-height: 1.8; letter-spacing: 0.04em; color: #b4c0bd; margin-top: 8px; max-width: 36em">結合移動式眼動儀與放聲思考，把瀏覽軌跡和觀看者說出的語意放在一起，用決策樹分析找出規則，轉成畫面上視覺語意的邊界。</div>
-<div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 12.5px; letter-spacing: 0.08em; line-height: 1.7; color: #9fb0ac"><span><a href="https://www.airitilibrary.com/Article/Detail/P20221101001-202208-202211010019-202211010019-65-85" style="color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #4d5f5c; text-underline-offset: 4px">期刊論文　《設計學刊》2022</a></span></div>
-</div>
-</div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><div role="img" aria-label="依時間推移的觀看歷程：《漁樂圖》上的結構隨時間變化" style="width: 100%; max-width: 104px; box-sizing: border-box; padding: 3px; background: #ffffff"><div class="hist" style="aspect-ratio: 300 / 609"><div></div><div></div></div></div></div>
-<div class="rb rw">
-<div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">05</span><span style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 18px; font-weight: 500; line-height: 1.5; letter-spacing: 0.05em">以觀看經驗生成新的畫面</span></div>
-<div style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 15px; line-height: 1.8; letter-spacing: 0.04em; color: #b4c0bd; margin-top: 8px; max-width: 36em">觀看者在歷程中形成的組織，也可以反過來成為創作的材料。</div>
-<div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 12.5px; letter-spacing: 0.08em; line-height: 1.7; color: #9fb0ac"><span>進行中</span></div>
-</div>
-</div><div id="publications" class="r" style="align-items: baseline; padding: 76px 0 20px">
+<div class="research-intro research-intro--agenda"><div class="research-intro-label">研究脈絡 <span>RESEARCH DIRECTION</span></div><div class="agenda-columns"><div class="agenda-item"><h3>觀看如何形成結構</h3><p>從凝視、移動與折返，理解觀看者如何逐步組織畫面。</p></div><div class="agenda-item"><h3>結構如何被運算</h3><p>將觀看歷程表徵為區域、關聯、權重與時間，使其可被分析與比較。</p></div><div class="agenda-item"><h3>從觀看經驗到設計生成</h3><p>探索觀看形成的關係結構，能否成為新的構圖與設計材料。</p></div></div></div><div class="research-list">
+<article class="research-entry research-entry--lead" id="research-experiential">
+  <div class="lead-kicker">博士論文 · 2026</div>
+<h3 class="research-title"><span><span class="lead-main-title">經驗式構圖</span><span class="lead-sub-title">從觀看到結構的運算框架</span></span></h3>
+  
+  <div class="research-text"><div class="research-description">不同於預先依畫面設定興趣區的做法，我從凝視點分布建立區域與關聯，並以「經驗式構圖」表徵觀看歷程中逐步生成的視覺組織。</div><div class="research-reference"><span><a href="https://hdl.handle.net/11296/w4rag5">閱讀博士論文 ↗</a></span></div></div>
+<figure class="thesis-primary-visual"><div class="sequence-kicker"><span>同一幅畫・觀看者 A 的不同階段</span></div><div class="sequence-panels sequence-panels--stages"><figure class="stage-frame"><img src="evs-phase-01.webp" alt="第 1 階段：遠山形成主核心"><figcaption><span class="stage-number">第 1 階段</span><span class="stage-title">遠山形成主核心</span></figcaption></figure><figure class="stage-frame"><img src="evs-phase-02.webp" alt="第 2 階段：中段水域"><figcaption><span class="stage-number">第 2 階段</span><span class="stage-title">中段水域</span></figcaption></figure><figure class="stage-frame"><img src="evs-phase-03.webp" alt="第 3 階段：右側與近景"><figcaption><span class="stage-number">第 3 階段</span><span class="stage-title">右側與近景</span></figcaption></figure><figure class="stage-frame"><img src="evs-phase-04.webp" alt="第 4 階段：植群與關聯增強"><figcaption><span class="stage-number">第 4 階段</span><span class="stage-title">植群與關聯增強</span></figcaption></figure></div><figcaption class="stage-reading-key"><span class="stage-key"><i class="stage-red"></i>紅色：新增／重組的結構</span><span class="stage-key"><i class="stage-white"></i>白色：既有結構</span><span class="stage-source">博士論文圖 4-13～4-16，第一至第四階段選幀（非等時距）。</span></figcaption></figure></article>
+
+<section class="published-research"><h3>相關研究成果</h3><article class="published-row"><figure class="published-image"><img src="evs-p0-published-fig9a.webp" alt="Applied Sciences 2025 圖 9(a)，凝視群聚分布" loading="lazy"></figure><div class="published-content"><span class="published-meta">期刊 · 2025</span><h4>從觀看到結構：視覺探索的運算框架</h4><p>整合凝視群聚、區域關聯、權重與時間，建立觀看歷程的運算與視覺化框架。</p><a class="paper-link" href="https://doi.org/10.3390/app15147900" target="_blank" rel="noopener">Applied Sciences <span aria-hidden="true">· 閱讀論文 ↗</span></a><span class="paper-link" style="text-decoration:none;margin-left:12px;color:#9fb0ac">Fig. 9(a), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">CC BY 4.0</a></span></div></article><article class="published-row"><figure class="published-image"><img src="research-04-heatmap.jpg" alt="山水畫上的凝視熱區圖" loading="lazy"></figure><div class="published-content"><span class="published-meta">期刊 · 2022</span><h4>瀏覽軌跡與語意解構中國山水</h4><p>結合移動式眼動儀與放聲思考，以決策樹分析觀看語意與視覺區域。</p><a class="paper-link" href="https://www.jdsyuntech.org/xiang-mu-1-1/%E7%80%8F%E8%A6%BD%E8%BB%8C%E8%B7%A1%E8%88%87%E8%AA%9E%E6%84%8F%E8%A7%A3%E6%A7%8B%E4%B8%AD%E5%9C%8B%E5%B1%B1%E6%B0%B4" target="_blank" rel="noopener">設計學刊 <span aria-hidden="true">· 閱讀論文 ↗</span></a></div></article><article class="published-row"><figure class="published-image"><img src="research-02.jpg" alt="構圖關係結構圖" loading="lazy"></figure><div class="published-content"><span class="published-meta">國際研討會 · 2023</span><h4>構圖中的關係結構視覺化</h4><p>將凝視點及區域連結視覺化，呈現觀看過程中的關係結構。</p><a class="paper-link" href="https://ieeexplore.ieee.org/document/10303042/" target="_blank" rel="noopener">IV 2023 · Tampere <span aria-hidden="true">· 閱讀論文 ↗</span></a></div></article><article class="published-row"><figure class="published-image"><img src="research-03-gaze.jpg" alt="山水畫中的凝視與留白" loading="lazy"></figure><div class="published-content"><span class="published-meta">國際研討會 · 2022</span><h4>山水畫中留白與掃視路徑的視覺化</h4><p>將凝視與掃視路徑表徵為節點與連線，觀察留白中的觀看活動。</p><a class="paper-link" href="https://ieeexplore.ieee.org/document/10017711/" target="_blank" rel="noopener">IV 2022 · Vienna <span aria-hidden="true">· 閱讀論文 ↗</span></a></div></article></section></div>
+<div id="publications" class="r" style="align-items: baseline; padding: 76px 0 20px">
 <div class="ra" style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.1em; color: #9fb0ac">PUBLICATIONS</div>
 <h2 class="rb" style="margin: 0; font-family: 'Noto Serif TC', 'Songti TC', serif; font-size: 40px; font-weight: 300; line-height: 1.3; letter-spacing: 0.1em">著作</h2>
 </div><div class="r" style="padding: 11px 0; border-top: 1px solid #2a3534">
@@ -102,7 +423,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #6fd6cd;outline-offset:3p
 <div class="rc" style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 13px; letter-spacing: 0.1em; line-height: 1.6; color: #9fb0ac">期刊　SCIE</div>
 </div><div class="r" style="padding: 11px 0; border-top: 1px solid #2a3534">
 <div class="ra" style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 13px; line-height: 26px; letter-spacing: 0.04em; color: #6fd6cd">2022</div>
-<div class="rb" style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 16px; line-height: 1.65; letter-spacing: 0.03em"><span style="font-size: 15.5px; line-height: 1.8; color: #c5d0cd"><span style="font-weight: 500; color: #e7ecea">陳冠臻</span>、李傳房、黃世輝。<a href="https://www.airitilibrary.com/Article/Detail/P20221101001-202208-202211010019-202211010019-65-85" style="color: #e7ecea; text-decoration: underline; text-decoration-color: #6fd6cd; text-underline-offset: 4px">瀏覽軌跡與語意解構中國山水</a>。《設計學刊》，6(1)，65–85。</span></div>
+<div class="rb" style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 16px; line-height: 1.65; letter-spacing: 0.03em"><span style="font-size: 15.5px; line-height: 1.8; color: #c5d0cd"><span style="font-weight: 500; color: #e7ecea">陳冠臻</span>、李傳房、黃世輝。<a href="https://www.jdsyuntech.org/xiang-mu-1-1/%E7%80%8F%E8%A6%BD%E8%BB%8C%E8%B7%A1%E8%88%87%E8%AA%9E%E6%84%8F%E8%A7%A3%E6%A7%8B%E4%B8%AD%E5%9C%8B%E5%B1%B1%E6%B0%B4" style="color: #e7ecea; text-decoration: underline; text-decoration-color: #6fd6cd; text-underline-offset: 4px">瀏覽軌跡與語意解構中國山水</a>。《設計學刊》，6(1)。</span></div>
 <div class="rc" style="font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 13px; letter-spacing: 0.1em; line-height: 1.6; color: #9fb0ac">期刊</div>
 </div><div class="r" style="padding: 11px 0; border-top: 1px solid #2a3534">
 <div class="ra" style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 13px; line-height: 26px; letter-spacing: 0.04em; color: #6fd6cd">2023</div>
@@ -208,57 +529,32 @@ button:focus-visible,a:focus-visible{outline:2px solid #6fd6cd;outline-offset:3p
 <nav style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 30px; font-size: 15px"><a href="#en-research">Research</a><a href="#en-publications">Publications</a><a href="#en-teaching">Teaching</a><a href="#en-background">Background</a><a href="#en-contact">Contact</a><button type="button" data-lang="zh" aria-label="切換為中文" style="background: none; border: 0; padding: 8px 0; margin: 0; cursor: pointer; line-height: inherit; font-family: 'Noto Sans TC', 'PingFang TC', sans-serif; font-size: 14px; letter-spacing: 0.12em; color: #6fd6cd">中文</button></nav>
 </header>
 
-<section style="display: flex; flex-wrap: wrap; gap: 48px 90px; padding-top: 96px">
-<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 44px">
+<section class="hero" style="display: flex; flex-wrap: wrap; gap: 48px 90px; padding-top: 96px">
+<div class="hero-copy" style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 44px">
 <p style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(38px, 5vw, 72px); font-weight: 500; line-height: 1.08; letter-spacing: -0.01em">Where the gaze dwells longest<br>is not necessarily<br>what organizes the picture.</p>
 <div style="height: 1px; background: #2a3534"></div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px 48px"><p style="margin: 0; flex: 1.4 1 340px; font-size: 17px; line-height: 1.6; color: #c5d0cd">I study how people look at pictures. Using eye tracking and computational methods, I turn the way the gaze dwells, moves, and returns across an image into structures that can be analyzed and visualized. I call the visual organization that forms in the act of viewing <em>experiential composition</em> (Emergent Visual Structure, EVS).</p><p style="margin: 0; flex: 1 1 260px; font-size: 17px; line-height: 1.6; color: #c5d0cd">Before my doctorate I studied at the Universität der Künste Berlin and worked as a visual communication designer. I have taught design at universities in Taiwan since 2015.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px 48px"><p style="margin: 0; flex: 1.4 1 340px; font-size: 17px; line-height: 1.6; color: #c5d0cd">I study how people look at pictures and how visual structure emerges in the process of viewing (Emergent Visual Structure, EVS). Combining eye tracking with computational methods, I analyze how gaze dwells, moves, and returns across an image. I use <em>experiential composition</em> to represent the viewer-side visual organization that forms over time.</p><p style="margin: 0; flex: 1 1 260px; font-size: 17px; line-height: 1.6; color: #c5d0cd">Before my doctorate I studied at the Universität der Künste Berlin and worked as a visual communication designer. My university teaching experience in Taiwan dates back to 2015.</p></div>
 </div>
 <div style="flex: 1 1 300px; max-width: 358px; display: flex; flex-direction: column; gap: 22px">
 <img src="portrait.jpg" alt="Portrait of Kuan-Chen Chen" style="width: 168px; height: 210px; object-fit: cover">
 <div style="height: 1px; background: #2a3534"></div>
-<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">NOW</div><div style="; font-size: 15px; line-height: 1.6">Ph.D. in Design</div></div><div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">DEGREE</div><div style="; font-size: 15px; line-height: 1.6">Graduate School of Design, National Yunlin University of Science and Technology</div></div><div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">BASED IN</div><div style="; font-size: 15px; line-height: 1.6">Yunlin, Taiwan</div></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">ACADEMIC PROFILE</div><div style="; font-size: 15px; line-height: 1.6">Ph.D. in Design</div></div><div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">DEGREE</div><div style="; font-size: 15px; line-height: 1.6">Graduate School of Design, National Yunlin University of Science and Technology</div></div><div style="display: flex; flex-direction: column; gap: 2px"><div style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 11px; letter-spacing: 0.1em; color: #9fb0ac">BASED IN</div><div style="; font-size: 15px; line-height: 1.6">Yunlin, Taiwan</div></div>
+<div class="hero-links"><a href="Kuan-Chen-Chen-CV.pdf" download>CV (PDF)</a><a href="mailto:kuanchencf@gmail.com">kuanchencf@gmail.com</a></div>
 </div>
 </section>
-<div id="en-research" class="r rr" style="align-items: baseline; padding: 76px 0 20px">
-<div class="ra" style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.1em; color: #9fb0ac">RESEARCH</div>
-<h2 class="rb" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 48px; font-weight: 500; line-height: 1.1; letter-spacing: -0.005em">Research</h2>
-</div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><img src="research-01.jpg" alt="Regions on Yu Le Tu generated from the viewing process" style="width: 100%; max-width: 104px; height: auto; display: block; box-sizing: border-box; padding: 3px; background: #ffffff"></div>
-<div class="rb rw">
-<div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">01</span><span style="font-size: 19px; font-weight: 500; line-height: 1.35"><a href="https://hdl.handle.net/11296/w4rag5" style="color: inherit; text-decoration: none">Experiential composition: a computational framework from viewing to structure</a></span></div>
-<div style="font-size: 15.5px; line-height: 1.6; color: #b4c0bd; margin-top: 8px; max-width: 62ch">Eye-tracking analysis usually divides a picture into areas of interest and counts how much each was looked at. I leave the picture undivided and keep the movements and links of the gaze across the whole painting, building a method that models and visualizes the viewing process. It was first tested on the Song-dynasty landscape painting <em>Yu Le Tu</em>.</div>
-<div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.04em; line-height: 1.7; color: #9fb0ac"><span><a href="https://hdl.handle.net/11296/w4rag5" style="color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #4d5f5c; text-underline-offset: 4px">Doctoral dissertation: National Yunlin University of Science and Technology, 2026</a></span></div>
+<div id="en-research" class="research-heading">
+<h2 class="research-heading-title" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 48px; font-weight: 500; line-height: 1.1; letter-spacing: -0.005em">Research</h2>
 </div>
-</div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><img src="research-02.jpg" alt="Relational structure on Yu Le Tu, with line weight showing connection strength" style="width: 100%; max-width: 104px; height: auto; display: block; box-sizing: border-box; padding: 3px; background: #ffffff"></div>
-<div class="rb rw">
-<div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">02</span><span style="font-size: 19px; font-weight: 500; line-height: 1.35"><a href="https://ieeexplore.ieee.org/document/10303042/" style="color: inherit; text-decoration: none">Visualizing relational structure in composition</a></span></div>
-<div style="font-size: 15.5px; line-height: 1.6; color: #b4c0bd; margin-top: 8px; max-width: 62ch">Links between fixations are drawn as a relational structure, so that how the parts of a picture act on one another during viewing can be seen and compared directly.</div>
-<div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.04em; line-height: 1.7; color: #9fb0ac"><span><a href="https://ieeexplore.ieee.org/document/10303042/" style="color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #4d5f5c; text-underline-offset: 4px">Conference paper: IV 2023, Tampere</a></span></div>
-</div>
-</div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><img src="research-03-gaze.jpg" alt="Gaze distribution and void on a shan shui painting" style="width: 100%; max-width: 104px; height: auto; display: block; box-sizing: border-box; padding: 3px; background: #ffffff"></div>
-<div class="rb rw">
-<div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">03</span><span style="font-size: 19px; font-weight: 500; line-height: 1.35"><a href="https://ieeexplore.ieee.org/document/10017711/" style="color: inherit; text-decoration: none">Visualizing void and scan paths in Shan Shui painting</a></span></div>
-<div style="font-size: 15.5px; line-height: 1.6; color: #b4c0bd; margin-top: 8px; max-width: 62ch">Gaze points and scan paths recorded while viewing a landscape painting are turned into nodes and links for analysis. The eye traces many paths and repeated saccades across the void, which a heat map does not show: void is not only a concept but a force at work in viewing.</div>
-<div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.04em; line-height: 1.7; color: #9fb0ac"><span><a href="https://ieeexplore.ieee.org/document/10017711/" style="color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #4d5f5c; text-underline-offset: 4px">Conference paper: IV 2022, Vienna</a></span></div>
-</div>
-</div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><img src="research-04-heatmap.jpg" alt="Gaze heat map on a shan shui painting" style="width: 100%; max-width: 104px; height: auto; display: block; box-sizing: border-box; padding: 3px; background: #ffffff"></div>
-<div class="rb rw">
-<div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">04</span><span style="font-size: 19px; font-weight: 500; line-height: 1.35"><a href="https://www.airitilibrary.com/Article/Detail/P20221101001-202208-202211010019-202211010019-65-85" style="color: inherit; text-decoration: none">Scan paths and semantic deconstruction of Chinese landscape painting</a></span></div>
-<div style="font-size: 15.5px; line-height: 1.6; color: #b4c0bd; margin-top: 8px; max-width: 62ch">Mobile eye tracking is combined with think-aloud protocols, so that scan paths and what viewers say they see are analysed together. Decision-tree analysis yields rules that are turned into the boundaries of visual meaning on the picture.</div>
-<div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.04em; line-height: 1.7; color: #9fb0ac"><span><a href="https://www.airitilibrary.com/Article/Detail/P20221101001-202208-202211010019-202211010019-65-85" style="color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: #4d5f5c; text-underline-offset: 4px">Journal paper: Journal of Design Studies, 2022</a></span></div>
-</div>
-</div><div class="r rr" style="padding: 24px 0; border-top: 1px solid #2a3534">
-<div class="ra" style="padding-top: 5px"><div role="img" aria-label="Viewing history over time: the structure on Yu Le Tu changing from moment to moment" style="width: 100%; max-width: 104px; box-sizing: border-box; padding: 3px; background: #ffffff"><div class="hist" style="aspect-ratio: 300 / 609"><div></div><div></div></div></div></div>
-<div class="rb rw">
-<div style="display: flex; gap: 14px; align-items: baseline"><span style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; color: #6fd6cd">05</span><span style="font-size: 19px; font-weight: 500; line-height: 1.35">Generating new pictures from viewing experience</span></div>
-<div style="font-size: 15.5px; line-height: 1.6; color: #b4c0bd; margin-top: 8px; max-width: 62ch">The organization a viewer forms while looking can in turn become material for making.</div>
-<div style="display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 12px; font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.04em; line-height: 1.7; color: #9fb0ac"><span>In progress</span></div>
-</div>
-</div><div id="en-publications" class="r" style="align-items: baseline; padding: 76px 0 20px">
+<div class="research-intro research-intro--agenda"><div class="research-intro-label">RESEARCH DIRECTION</div><div class="agenda-columns"><div class="agenda-item"><h3>How viewing forms structure</h3><p>Understand how viewers organize a picture through fixations, movements and returns.</p></div><div class="agenda-item"><h3>How structure can be computed</h3><p>Represent viewing through regions, relations, weight and time, making it available for analysis.</p></div><div class="agenda-item"><h3>From viewing experience to generative design</h3><p>Explore whether relational structures formed in viewing can become material for new compositions and design.</p></div></div></div><div class="research-list">
+<article class="research-entry research-entry--lead" id="en-research-experiential">
+  <div class="lead-kicker">DOCTORAL DISSERTATION · 2026</div>
+<h3 class="research-title"><span><span class="lead-main-title">Experiential composition</span><span class="lead-sub-title">A computational framework from viewing to structure</span></span></h3>
+  
+  <div class="research-text"><div class="research-description">Rather than defining areas of interest in advance, I derive regions and relations from fixation distributions. Experiential composition represents the visual organization that takes shape over the course of viewing.</div><div class="research-reference"><span><a href="https://hdl.handle.net/11296/w4rag5">Read dissertation ↗</a></span></div></div>
+<figure class="thesis-primary-visual"><div class="sequence-kicker"><span>SAME PICTURE · VIEWER A, SELECTED STAGES</span></div><div class="sequence-panels sequence-panels--stages"><figure class="stage-frame"><img src="evs-phase-01.webp" alt="STAGE 01：Mountain as initial focus"><figcaption><span class="stage-number">STAGE 01</span><span class="stage-title">Mountain as initial focus</span></figcaption></figure><figure class="stage-frame"><img src="evs-phase-02.webp" alt="STAGE 02：Middle waters"><figcaption><span class="stage-number">STAGE 02</span><span class="stage-title">Middle waters</span></figcaption></figure><figure class="stage-frame"><img src="evs-phase-03.webp" alt="STAGE 03：Right and foreground"><figcaption><span class="stage-number">STAGE 03</span><span class="stage-title">Right and foreground</span></figcaption></figure><figure class="stage-frame"><img src="evs-phase-04.webp" alt="STAGE 04：Stronger vegetation-region relations"><figcaption><span class="stage-number">STAGE 04</span><span class="stage-title">Stronger regional relations</span></figcaption></figure></div><figcaption class="stage-reading-key"><span class="stage-key"><i class="stage-red"></i>Red: new or reorganized structure</span><span class="stage-key"><i class="stage-white"></i>White: existing structure</span><span class="stage-source">Dissertation, Figs. 4-13–4-16. Selected frames from stages 1–4 (not equally spaced).</span></figcaption></figure></article>
+
+<section class="published-research"><h3>RELATED PUBLISHED RESEARCH</h3><article class="published-row"><figure class="published-image"><img src="evs-p0-published-fig9a.webp" alt="Applied Sciences 2025, Figure 9(a): distribution of fixation clusters" loading="lazy"></figure><div class="published-content"><span class="published-meta">JOURNAL · 2025</span><h4>From Viewing to Structure: A Computational Framework for Modeling and Visualizing Visual Exploration</h4><p>Integrates fixation clusters, regional relations, weight and time into a computational and visual representation of viewing.</p><a class="paper-link" href="https://doi.org/10.3390/app15147900" target="_blank" rel="noopener">Applied Sciences <span aria-hidden="true">· Read paper ↗</span></a><span class="paper-link" style="text-decoration:none;margin-left:12px;color:#9fb0ac">Fig. 9(a), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">CC BY 4.0</a></span></div></article><article class="published-row"><figure class="published-image"><img src="research-04-heatmap.jpg" alt="Gaze heat map on a Shan Shui painting" loading="lazy"></figure><div class="published-content"><span class="published-meta">JOURNAL · 2022</span><h4>Scan paths and semantic deconstruction of Chinese landscape painting</h4><p>Combines mobile eye tracking and think-aloud protocols with decision-tree analysis of viewing semantics and visual regions.</p><a class="paper-link" href="https://www.jdsyuntech.org/xiang-mu-1-1/%E7%80%8F%E8%A6%BD%E8%BB%8C%E8%B7%A1%E8%88%87%E8%AA%9E%E6%84%8F%E8%A7%A3%E6%A7%8B%E4%B8%AD%E5%9C%8B%E5%B1%B1%E6%B0%B4" target="_blank" rel="noopener">Journal of Design Studies <span aria-hidden="true">· Read paper ↗</span></a></div></article><article class="published-row"><figure class="published-image"><img src="research-02.jpg" alt="Visualization of relational structure in composition" loading="lazy"></figure><div class="published-content"><span class="published-meta">CONFERENCE · 2023</span><h4>Relational Structure Visualization in Composition</h4><p>Visualizes fixations and links between regions to reveal patterns of relations in viewing.</p><a class="paper-link" href="https://ieeexplore.ieee.org/document/10303042/" target="_blank" rel="noopener">IV 2023 · Tampere <span aria-hidden="true">· Read paper ↗</span></a></div></article><article class="published-row"><figure class="published-image"><img src="research-03-gaze.jpg" alt="Gaze distribution and void in Shan Shui painting" loading="lazy"></figure><div class="published-content"><span class="published-meta">CONFERENCE · 2022</span><h4>Visualization of the Relationship between Void and Eye Movement Scan Paths in Shan Shui Paintings</h4><p>Represents fixations and scan paths as nodes and links to examine viewing activity across the void.</p><a class="paper-link" href="https://ieeexplore.ieee.org/document/10017711/" target="_blank" rel="noopener">IV 2022 · Vienna <span aria-hidden="true">· Read paper ↗</span></a></div></article></section></div>
+<div id="en-publications" class="r" style="align-items: baseline; padding: 76px 0 20px">
 <div class="ra" style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.1em; color: #9fb0ac">PUBLICATIONS</div>
 <h2 class="rb" style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 48px; font-weight: 500; line-height: 1.1; letter-spacing: -0.005em">Publications</h2>
 </div><div class="r" style="padding: 11px 0; border-top: 1px solid #2a3534">
@@ -267,7 +563,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #6fd6cd;outline-offset:3p
 <div class="rc" style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; line-height: 1.6; color: #9fb0ac">Journal, SCIE</div>
 </div><div class="r" style="padding: 11px 0; border-top: 1px solid #2a3534">
 <div class="ra" style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 13px; line-height: 26px; letter-spacing: 0.04em; color: #6fd6cd">2022</div>
-<div class="rb" style="font-size: 16px; line-height: 1.55"><span style="font-family: 'IBM Plex Sans', 'Noto Sans TC', sans-serif; font-size: 15.5px; line-height: 1.6; letter-spacing: 0; color: #c5d0cd"><span style="font-weight: 500; color: #e7ecea">Chen, K.-C.</span>, Lee, C.-F., &amp; Hwang, S.-H. <a href="https://www.airitilibrary.com/Article/Detail/P20221101001-202208-202211010019-202211010019-65-85" style="color: #e7ecea; text-decoration: underline; text-decoration-color: #6fd6cd; text-underline-offset: 4px">Scan-paths and Semantic Deconstruction of Chinese Landscape Paintings</a>. <em>Journal of Design Studies</em>, 6(1), 65–85.</span></div>
+<div class="rb" style="font-size: 16px; line-height: 1.55"><span style="font-family: 'IBM Plex Sans', 'Noto Sans TC', sans-serif; font-size: 15.5px; line-height: 1.6; letter-spacing: 0; color: #c5d0cd"><span style="font-weight: 500; color: #e7ecea">Chen, K.-C.</span>, Lee, C.-F., &amp; Hwang, S.-H. <a href="https://www.jdsyuntech.org/xiang-mu-1-1/%E7%80%8F%E8%A6%BD%E8%BB%8C%E8%B7%A1%E8%88%87%E8%AA%9E%E6%84%8F%E8%A7%A3%E6%A7%8B%E4%B8%AD%E5%9C%8B%E5%B1%B1%E6%B0%B4" style="color: #e7ecea; text-decoration: underline; text-decoration-color: #6fd6cd; text-underline-offset: 4px">Scan-paths and Semantic Deconstruction of Chinese Landscape Paintings</a>. <em>Journal of Design Studies</em>, 6(1).</span></div>
 <div class="rc" style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 12px; letter-spacing: 0.06em; line-height: 1.6; color: #9fb0ac">Journal</div>
 </div><div class="r" style="padding: 11px 0; border-top: 1px solid #2a3534">
 <div class="ra" style="font-family: 'IBM Plex Mono', Menlo, monospace; font-size: 13px; line-height: 26px; letter-spacing: 0.04em; color: #6fd6cd">2023</div>
@@ -370,6 +666,13 @@ button:focus-visible,a:focus-visible{outline:2px solid #6fd6cd;outline-offset:3p
 (function () {
   var zh = document.getElementById('zh'), en = document.getElementById('en');
   var TITLES = { zh: '陳冠臻 Kuan-Chen Chen', en: 'Kuan-Chen Chen 陳冠臻' };
+  var SECTIONS = ['research','research-experiential','publications','teaching','background','contact'];
+  function langFromHash() {
+    var h = location.hash.slice(1);
+    if (h === 'en' || SECTIONS.some(function(s){return h === 'en-' + s;})) return 'en';
+    if (h === 'zh' || SECTIONS.indexOf(h) !== -1) return 'zh';
+    return null;
+  }
   function show(lang, keepPlace) {
     var y = window.scrollY, h = document.documentElement.scrollHeight - window.innerHeight;
     var ratio = h > 0 ? y / h : 0;
@@ -382,16 +685,51 @@ button:focus-visible,a:focus-visible{outline:2px solid #6fd6cd;outline-offset:3p
     }
     try { localStorage.setItem('lang', lang); } catch (e) {}
   }
+  function scrollToHash() {
+    var target = document.getElementById(location.hash.slice(1));
+    if (target && !target.closest('[hidden]')) { if (target.tagName === 'DETAILS') target.open = true; requestAnimationFrame(function(){target.scrollIntoView();}); }
+  }
   var saved = null;
   try { saved = localStorage.getItem('lang'); } catch (e) {}
-  var fromHash = /^#en(-|$)/.test(location.hash) ? 'en' : null;
-  var start = fromHash || (saved === 'en' || saved === 'zh' ? saved : null);
-  if (start && start !== 'zh') show(start, false);
+  var start = langFromHash() || (saved === 'en' ? 'en' : 'zh');
+  show(start, false);
+  if (langFromHash()) scrollToHash();
+  window.addEventListener('hashchange', function () {
+    var lang = langFromHash();
+    if (lang) { show(lang, false); scrollToHash(); }
+  });
   document.addEventListener('click', function (ev) {
     var b = ev.target.closest('[data-lang]');
-    if (b) show(b.getAttribute('data-lang'), true);
+    if (!b) return;
+    var lang = b.getAttribute('data-lang');
+    var current = location.hash.slice(1).replace(/^en-/, '');
+    var section = SECTIONS.indexOf(current) !== -1 ? current : null;
+    show(lang, !section);
+    var hash = section ? (lang === 'en' ? 'en-' + section : section) : lang;
+    if (location.hash !== '#' + hash) history.replaceState(null, '', '#' + hash);
+    if (section) scrollToHash();
   });
 })();
 </script>
-<script>(function(){var P=47.2,H=238,W=1251;document.querySelectorAll('.hist').forEach(function(el){var a=el.children[0],b=el.children[1],k=0;function pos(d,i){var s=el.clientHeight/H;d.style.backgroundPosition=(-i*P*s)+'px 0'}if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;setInterval(function(){var h=el.clientHeight;if(!h)return;var s=h/H,n=Math.max(1,Math.floor((W*s-el.clientWidth)/(P*s))+1);pos(a,k);k=(k+1)%n;pos(b,k);b.style.transition='opacity .7s ease';b.style.opacity='1';setTimeout(function(){pos(a,k);b.style.transition='none';b.style.opacity='0'},800)},1300)})})();</script></body>
+<script>
+(function(){
+ var P=47.2,H=238,W=1251;
+ document.querySelectorAll('.hist').forEach(function(el){
+  var figure=el.closest('figure'),btn=figure&&figure.querySelector('.history-toggle'); if(!btn)return;
+  var a=el.children[0],b=el.children[1],k=0,timer=null,fade=null;
+  var en=!!el.closest('#en'), play=en?'Play viewing history':'播放觀看歷程', pause=en?'Pause viewing history':'暫停觀看歷程';
+  function pos(d,i){var sc=el.clientHeight/H;d.style.backgroundPosition=(-i*P*sc)+'px 0'}
+  function step(){
+   var h=el.clientHeight;if(!h)return;
+   var sc=h/H,n=Math.max(1,Math.floor((W*sc-el.clientWidth)/(P*sc))+1);
+   pos(a,k);k=(k+1)%n;pos(b,k);b.style.transition='opacity .7s ease';b.style.opacity='1';
+   clearTimeout(fade);fade=setTimeout(function(){pos(a,k);b.style.transition='none';b.style.opacity='0'},800);
+  }
+  btn.addEventListener('click',function(){
+   if(timer!==null){clearInterval(timer);clearTimeout(fade);pos(a,k);b.style.transition='none';b.style.opacity='0';timer=null;btn.textContent=play;btn.setAttribute('aria-pressed','false');}
+   else {step();timer=setInterval(step,1300);btn.textContent=pause;btn.setAttribute('aria-pressed','true');}
+  });
+ });
+})();
+</script></body>
 </html>
